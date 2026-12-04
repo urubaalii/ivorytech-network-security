@@ -94,16 +94,6 @@ a simulated confidential payroll document.
 Network Security | Packet Analysis | Service Enumeration |
 Access Control | Cryptography | Security Policy Development
 
-## Academic Information
-
-University: New York Institute of Technology
-
-Course: Information Security Engineering & Administration
-
-Semester: Spring 2026
-
-Author: Uruba Ali
-
 ## Disclaimer
 
 This project was developed for academic and educational purposes.
