@@ -149,11 +149,3 @@ Demonstration of asymmetric cryptography using a simulated confidential payroll 
 ## Lessons Learned
 
 This project strengthened my understanding of enterprise cybersecurity and demonstrated the importance of combining network security, access management, cryptography, and organizational policies to establish a layered approach to cyber defense.
-
-## Academic Information
-
-- **University:** New York Institute of Technology
-- **Course:** Information Security Engineering & Administration
-- **Semester:** Spring 2026
-- **Author:** Uruba Ali
-- **Project Type:** Undergraduate Final Project
