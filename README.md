@@ -99,3 +99,61 @@ Access Control | Cryptography | Security Policy Development
 This project was developed for academic and educational purposes.
 Security testing was conducted in a local educational environment.
 The company and its infrastructure are simulated.
+
+## Screenshots & Project Documentation
+
+### 1. Enterprise Network Architecture
+
+Conceptual enterprise network designed using Cisco Packet Tracer, illustrating the placement of workstations, servers, routers, switches, firewalls, and wireless access points.
+
+[View Network Topology](screenshots/network-topology.pdf)
+
+### 2. Wireshark Packet Analysis
+
+Analysis of Telnet network traffic to demonstrate the security risks associated with plaintext communication and the importance of encrypted alternatives such as SSH.
+
+[View Wireshark Analysis](screenshots/wireshark-analysis%20.pdf)
+
+### 3. Nmap Port Scanning
+
+Local port scan conducted to identify open TCP ports and associated service labels, providing insight into potential system exposure.
+
+[View Nmap Scan Results](screenshots/nmap-results.pdf)
+
+### 4. Departmental Access Control
+
+Permission model demonstrating the principle of least privilege through departmental access restrictions and different levels of authorization.
+
+[View Access Control Permissions](screenshots/access-control.pdf)
+
+### 5. Malware & Phishing Prevention Policy
+
+Organizational security policy outlining preventative measures, employee responsibilities, authentication practices, and security incident reporting procedures.
+
+[View Security Policy](screenshots/security-policy.pdf)
+
+### 6. RSA Encryption & Decryption
+
+Demonstration of asymmetric cryptography using a simulated confidential payroll document to illustrate the role of public and private keys in protecting sensitive information.
+
+[View RSA Encryption Demonstration](screenshots/rsa-encryption.pdf)
+
+## Key Findings
+
+- Unencrypted communication protocols introduce confidentiality risks.
+- Open ports and active services require regular security assessment.
+- Role-based access restrictions help reduce unauthorized access.
+- Organizational security policies complement technical security controls.
+- Asymmetric encryption supports the protection of sensitive information.
+
+## Lessons Learned
+
+This project strengthened my understanding of enterprise cybersecurity and demonstrated the importance of combining network security, access management, cryptography, and organizational policies to establish a layered approach to cyber defense.
+
+## Academic Information
+
+- **University:** New York Institute of Technology
+- **Course:** Information Security Engineering & Administration
+- **Semester:** Spring 2026
+- **Author:** Uruba Ali
+- **Project Type:** Undergraduate Final Project
